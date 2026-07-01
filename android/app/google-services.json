@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "430026143391",
+    "project_id": "automonitor-2026",
+    "storage_bucket": "automonitor-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:430026143391:android:9dfc44ecf95f2772e8d4aa",
+        "android_client_info": {
+          "package_name": "com.example.automonitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyUZ2dNeUgmDpSTAy_NDNtj0TXxNkyvZc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
